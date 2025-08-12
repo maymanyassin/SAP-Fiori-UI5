@@ -1,0 +1,142 @@
+{
+  "_version": "1.65.0",
+  "sap.app": {
+    "id": "mohamed.sap.com.project01",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.18.4",
+      "toolsId": "5f251d93-f23d-4adb-9616-2f38c591a0b2"
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.139.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "mohamed.sap.com.project01.i18n.i18n"
+        }
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "mohamed.sap.com.project01.view",
+        "async": true,
+        "viewPath": "mohamed.sap.com.project01.view"
+      },
+      "routes": [
+        {
+          "name": "RoutePage01",
+          "pattern": ":?query:",
+          "target": [
+            "TargetPage01"
+          ]
+        },
+        {
+          "name": "RoutePage02",
+          "pattern": "page2",
+          "target": [
+            "TargetPage02"
+          ]
+        },
+        {
+          "name": "RoutePage03",
+          "pattern": "page3",
+          "target": [
+            "TargetPage03"
+          ]
+        },
+        {
+          "name": "RoutePage04",
+          "pattern": "page4",
+          "target": [
+            "TargetPage04"
+          ]
+        },
+        {
+          "name": "RoutePage05",
+          "pattern": "page5",
+          "target": [
+            "TargetPage05"
+          ]
+        }        
+      ],
+      "targets": {
+        "TargetPage01": {
+          "id": "Page01",
+          "name": "Page01"
+        },
+          "TargetPage02": {
+          "id": "Page02",
+          "name": "Page02"
+        },
+          "TargetPage03": {
+          "id": "Page03",
+          "name": "Page03"
+        },
+          "TargetPage04": {
+          "id": "Page04",
+          "name": "Page04"
+        },
+          "TargetPage05": {
+          "id": "Page05",
+          "name": "Page05"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "mohamed.sap.com.project01.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}

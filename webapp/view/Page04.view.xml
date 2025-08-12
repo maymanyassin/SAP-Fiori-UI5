@@ -1,0 +1,21 @@
+<mvc:View controllerName="mohamed.sap.com.project01.controller.Page04"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page4" title="{i18n>page4}">
+        <Panel id="pnl4">
+            <VBox id="vbx4">
+                <Label id="lbl12" text="{i18n>lbl12txt}"></Label>
+                <Input id="int3"></Input>
+
+                <Label id="lbl13" text="{i18n>lbl13txt}"></Label>
+                <Input id="int4" ></Input>
+
+                <Label id="lbl14" text="{i18n>lbl14txt}"></Label>
+                <Input id="int5" ></Input>
+
+            </VBox>
+        </Panel>
+
+
+    </Page>
+</mvc:View>

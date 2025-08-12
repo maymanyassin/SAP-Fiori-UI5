@@ -1,0 +1,60 @@
+<mvc:View controllerName="mohamed.sap.com.project01.controller.Page03"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page3" title="{i18n>page3}">
+
+        <Panel id="pnl3">
+            <VBox id="vbx3">
+
+                <HBox id="HBox1" >
+                    <Label id="lbl3" text="{i18n>lbl3txt}"></Label>
+                    <Text id="txt1" text="{i18n>txt1txt}" ></Text>
+                </HBox>
+
+                <HBox id="HBox2" >
+                    <Label id="lbl4" text="{i18n>lbl4txt}"></Label>
+                    <Text id="txt2" text="{i18n>txt2txt}" ></Text>
+                </HBox>
+                
+                <HBox id="HBox3" >
+                    <Label id="lbl5" text="{i18n>lbl5txt}"></Label>
+                    <Text id="txt3" text="{i18n>txt3txt}" ></Text>
+                </HBox>
+
+                <HBox id="HBox4" >
+                    <Label id="lbl6" text="{i18n>lbl6txt}"></Label>
+                    <Text id="txt4" text="{i18n>txt4txt}" ></Text>
+                </HBox>
+
+                <HBox id="HBox5" >
+                    <Label id="lbl7" text="{i18n>lbl7txt}"></Label>
+                    <Text id="txt5" text="{i18n>txt5txt}" ></Text>
+                </HBox>
+
+                <HBox id="HBox6" >
+                    <Label id="lbl8" text="{i18n>lbl8txt}"></Label>
+                    <TextArea id="txtarea6" value="{i18n>txtarea6txt}" width="50%"></TextArea>
+                </HBox>
+
+                <HBox id="HBox7" >
+                    <Label id="lbl9" text="{i18n>lbl9txt}"></Label>
+                    <Text id="txt7" text="{i18n>txt7txt}" ></Text>
+                </HBox>
+
+                <HBox id="HBox8" >
+                    <Label id="lbl10" text="{i18n>lbl10txt}"></Label>
+                    <Text id="txt8" text="{i18n>txt8txt}" ></Text>
+                </HBox>
+                
+                <HBox id="HBox9" >
+                        <Label id="lbl11" text="{i18n>lbl11txt}"></Label>
+                        <Text id="txt9" text="{i18n>txt9txt}" ></Text>
+                </HBox>
+
+
+
+            </VBox>
+        </Panel>
+
+    </Page>
+</mvc:View>
